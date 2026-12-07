@@ -117,3 +117,20 @@ footer.site-footer{background:var(--ink);padding:64px 60px 28px;display:block;}
 .build-shot img{display:block;width:100%;height:auto;}
 .build-link{align-self:flex-start;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;font-weight:500;color:var(--terra);text-decoration:none;border-bottom:1px solid rgba(139,58,26,0.35);padding-bottom:2px;}
 .build-link:hover{color:var(--night);border-color:var(--night);}
+
+/* buttons size to their text */
+.btn{white-space:nowrap;justify-content:center;width:auto;}
+.ft-sub{display:inline-flex;}
+/* page hero with a photo */
+.page-hero.with-photo{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;align-items:center;}
+.page-hero-photo{position:relative;z-index:2;aspect-ratio:4/5;background-size:cover;background-position:center;border-radius:14px;box-shadow:0 24px 48px -20px rgba(0,0,0,0.55);}
+/* On This Note logo */
+.sk-logo{display:block;width:150px;height:auto;margin:6px 0 22px;transform:rotate(-3deg);}
+.otn-head{display:flex;gap:28px;align-items:center;margin-bottom:8px;}
+.otn-head .otn-logo{width:104px;height:auto;flex-shrink:0;transform:rotate(-4deg);}
+@media(max-width:860px){
+  .page-hero.with-photo{grid-template-columns:1fr;gap:36px;}
+  .page-hero-photo{max-width:320px;}
+  .otn-head{gap:18px;}
+  .otn-head .otn-logo{width:76px;}
+}

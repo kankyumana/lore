@@ -140,3 +140,7 @@ footer.site-footer{background:var(--ink);padding:64px 60px 28px;display:block;}
 .card-logo{display:block;width:44px;height:44px;margin:4px 0 14px;filter:drop-shadow(0 6px 10px rgba(28,20,16,0.25));}
 /* justified text looks gappy on narrow screens */
 @media(max-width:860px){ p,li,.wide-text,.build-desc,.event-desc,.work-body,.int-body,.sk-desc{ text-align:left!important; } }
+
+.build-links{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 0;font-size:14px;}
+.build-links a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;}
+.build-links a::after{content:" \2192";}

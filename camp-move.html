@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Camp has moved</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FFF6E9;color:#2A2140;font:17px/1.5 system-ui,sans-serif}main{max-width:460px;padding:28px;text-align:center}h1{font-size:28px;margin:0 0 8px}a.b{display:inline-block;margin-top:14px;background:#FCCA59;color:#2A2140;border:3px solid #2A2140;border-radius:999px;padding:10px 20px;font-weight:700;text-decoration:none;box-shadow:0 4px 0 #2A2140}small{display:block;margin-top:16px;color:#6B6280}</style></head>
+<body><main><h1>Camp has moved</h1><p id="msg">Camp now lives at camp-1rx.pages.dev.</p><a class="b" id="go" href="https://camp-1rx.pages.dev/">Go to Camp</a><small>Your camp keys stay on this phone and travel only inside the link.</small></main>
+<script>
+(function () {
+  var pairs = [];
+  try { Object.keys(localStorage).forEach(function (k) { var m = /^camp:key:(.+)$/.exec(k); if (m && localStorage.getItem(k)) pairs.push(m[1] + '.' + localStorage.getItem(k)); }); } catch (e) {}
+  if (pairs.length) {
+    document.getElementById('go').href = 'https://camp-1rx.pages.dev/#keys=' + pairs.join(',');
+    document.getElementById('go').textContent = 'Take my camp keys to the new Camp';
+    document.getElementById('msg').textContent = 'Camp now lives at camp-1rx.pages.dev. This phone has the keys for ' + pairs.length + (pairs.length === 1 ? ' camp' : ' camps') + '. Tap below to bring them across, then sign in with your camp name and secret word.';
+  }
+})();
+</script></body></html>
